@@ -1,0 +1,19 @@
+# Simulation work libraries and logs
+sim/work/
+sim/transcript
+sim/vsim.wlf
+sim/*.log
+sim/modelsim.ini
+
+# Generated waveforms
+results/waveforms/*.vcd
+results/waveforms/*.wlf
+results/waveforms/*.fsdb
+
+# Other simulator artifacts
+*.vvp
+*.out
+xsim.dir/
+*.jou
+*.pb
+*.log
